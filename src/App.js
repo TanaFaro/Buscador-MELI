@@ -1,22 +1,30 @@
-import logo from './logo.svg';
 import './App.css';
 
+
 function App() {
+
+  const handleSearch = (e) => {
+    e.preventDefault();
+}
   return (
     <div className="App">
       <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+      <img src="https://http2.mlstatic.com/ui/navigation/4.5.0/mercadolibre/logo__large_plus@2x.png" alt="Mercado Libre"/>;
+      <form onSubmit= {handleSearch}>
+              <input 
+                type="text"
+                placeholder="Find your product..."
+                className="form-control"
+                name="searchText"
+                autoComplete="off"
+               />
+               <button
+                  type="submit"
+                  className="btn m-3 btn-block btn-inline-primary"
+              > Search...
+               </button>
+      </form>
+          
       </header>
     </div>
   );
